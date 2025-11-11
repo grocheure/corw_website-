@@ -1,0 +1,54 @@
+body{
+    background-color: rgb(255, 255, 255);
+}
+#warrior-img{
+    height: 500px;
+    display: block;
+    position: relative;
+    top: 500px;
+    transform: scaleX(-1);
+}
+#shark-img{
+    height: 600px;
+    width: 650px;
+    display: block;
+    margin: auto;
+    position: relative;
+    left: 440px;
+    top:250px;
+}
+#crow-quote1{
+    position: relative;
+    left: 400px;
+    bottom:300px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#crow-quote2{
+    position: relative;
+    left: 1000px;
+    bottom:300px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#crow-quote3{
+    position: relative;
+    left: 1050px;
+    bottom:300px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#shark-quote{
+    position: relative;
+    left: 100px;
+    bottom:225px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#warrior-quote{
+    position: relative;
+    left: 1000px;
+    top:150px;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
